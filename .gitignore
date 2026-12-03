@@ -39,3 +39,14 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+/src/generated/prisma
+
+playwright/.auth/
+
+# Playwright generated reports
+/playwright-report/
+/test-results/
+
+# Local editor settings
+.vscode/
