@@ -10,6 +10,15 @@ TaskFlow is a full-stack project management application that helps users organiz
 
 The application includes GitHub authentication, project management, task tracking, status updates, and a responsive user interface.
 
+## Screenshots
+
+### Dashboard
+![TaskFlow Dashboard](docs/screenshots/dashboard.png)
+
+### Project Details
+![Task Board](docs/screenshots/project-details.png)
+
+
 ## Features
 
 - Authentication: Sign in and sign out using GitHub OAuth.
